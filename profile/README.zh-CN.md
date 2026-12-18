@@ -1,5 +1,7 @@
 <h1 align="center">SiClink</h1>
 
+<p align="center"><a href="./README.md">English</a> | <strong>简体中文</strong></p>
+
 <p align="center">
   <strong>开放神经数据，构建脑机智能。</strong>
 </p>
