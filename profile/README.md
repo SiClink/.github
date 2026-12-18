@@ -1,7 +1,5 @@
 <h1 align="center">SiClink</h1>
 
-<p align="center"><strong>English</strong> | <a href="./README.zh-CN.md">简体中文</a></p>
-
 <p align="center">
   <strong>Open neural data. Build brain-machine intelligence.</strong>
 </p>
@@ -55,7 +53,7 @@ Public datasets, active benchmarks, and reference repositories currently availab
 | --- | --- | --- | --- |
 | [**Mouse Visual Cortex Spiking Dataset (v1)**](https://huggingface.co/datasets/SiClink/mouse-visual-cortex-spiking-responses-to-chinese-characters) | Invasive 128-channel mouse visual cortex spiking recordings under Chinese character visual stimuli. | Hugging Face | <img alt="Live" src="https://img.shields.io/badge/status-live-16A34A?style=flat-square"> |
 | [**Mouse Visual Reconstruction BCI Challenge**](https://www.kaggle.com/competitions/siclink-mouse-visual-reconstruction-bci-challenge) | Public three-task benchmark evaluating **unseen character reconstruction**, **cross-day generalization**, and **single-trial decoding**. | Kaggle | <img alt="Active" src="https://img.shields.io/badge/status-active-0B5FFF?style=flat-square"> |
-| [**SiClink/mouse-visual-reconstruction-baseline**](https://github.com/SiClink/mouse-visual-reconstruction-baseline) | Official baseline implementation, data loading, and [evaluation criteria (`SCORING.md`)](https://github.com/SiClink/mouse-visual-reconstruction-baseline/blob/main/SCORING.md) for the visual reconstruction benchmark. | GitHub | <img alt="Live" src="https://img.shields.io/badge/status-live-16A34A?style=flat-square"> |
+| [**SiClink/mouse-visual-reconstruction-baseline**](https://github.com/SiClink/mouse-visual-reconstruction-baseline) | Official baseline implementation, data loading, and [evaluation criteria](https://github.com/SiClink/mouse-visual-reconstruction-baseline/blob/main/SCORING.md) for the visual reconstruction benchmark. | GitHub | <img alt="Live" src="https://img.shields.io/badge/status-live-16A34A?style=flat-square"> |
 | [**SiClink/neural-to-image-retrieval**](https://github.com/SiClink/neural-to-image-retrieval) | Early neural-to-image retrieval work on public recordings, iterating toward SiClink's invasive visual cortex datasets. | GitHub | <img alt="Iterating" src="https://img.shields.io/badge/status-iterating-F59E0B?style=flat-square"> |
 
 <a id="research"></a>
@@ -70,8 +68,6 @@ Our open visual BCI research advances across four core scientific and engineerin
 | **2. Complex &amp; Dynamic Visual Encoding / Decoding** | Bidirectional mapping on natural images and dynamic video sequences, temporal dynamics modeling, and cross-subject alignment. | Natural image &amp; video visual stimuli, expanded multi-day longitudinal cohorts, and unified encoding/decoding benchmarks. | <img alt="Next" src="https://img.shields.io/badge/stage-next-0B5FFF?style=flat-square"> |
 | **3. Low-Latency Online Systems** | Streaming neural decoding under strict latency constraints, online spike sorting and feature stability, and real-time validation. | Continuous streaming recordings, online sorting research previews, and latency-aware online decoding benchmarks. | <img alt="Planned" src="https://img.shields.io/badge/stage-planned-6366F1?style=flat-square"> |
 | **4. Bidirectional Writing &amp; Behavioral Validation** | Stimulation-response modeling, stimulation pattern control, and perceptual verification in closed loop. | Stimulation-response datasets and behavioral paradigms—*readout first, strictly safety-gated; public tracks open only after reproducible behavioral &amp; safety validation.* | <img alt="Exploring" src="https://img.shields.io/badge/stage-exploring-6B7280?style=flat-square"> |
-
-> **Evaluation Principles:** Leakage-free data splits, reproducible open baselines, and explicit control comparisons so progress reflects genuine neural information decoding rather than dataset shortcuts.
 
 <a id="roadmap"></a>
 
@@ -96,7 +92,7 @@ Through the **Open Visual BCI Community (OVBC)**, GitHub serves as our central h
 | --- | --- | --- |
 | **Research Proposals (RFC)** | Propose research questions, experimental paradigms, or data collection needs | [GitHub Discussions · Ideas](https://github.com/orgs/SiClink/discussions/categories/ideas) |
 | **Research Showcase** | Share papers, technical reports, open models, and application demos | [GitHub Discussions · Show &amp; Tell](https://github.com/orgs/SiClink/discussions/categories/show-and-tell) |
-| **Benchmarks &amp; Code** | Baseline PRs, reproducibility notes, and [evaluation criteria (`SCORING.md`)](https://github.com/SiClink/mouse-visual-reconstruction-baseline/blob/main/SCORING.md) | [mouse-visual-reconstruction-baseline](https://github.com/SiClink/mouse-visual-reconstruction-baseline) |
+| **Benchmarks &amp; Code** | Baseline PRs, reproducibility notes, and [evaluation criteria](https://github.com/SiClink/mouse-visual-reconstruction-baseline/blob/main/SCORING.md) | [mouse-visual-reconstruction-baseline](https://github.com/SiClink/mouse-visual-reconstruction-baseline) |
 | **Challenge Discussions** | Competition rules, technical Q&amp;A, and community solutions | [Join Kaggle Discussion](https://www.kaggle.com/competitions/siclink-mouse-visual-reconstruction-bci-challenge/discussion) |
 | **Datasets &amp; Collaboration** | Dataset downloads &amp; Data Cards on [Hugging Face](https://huggingface.co/datasets/SiClink/mouse-visual-cortex-spiking-responses-to-chinese-characters); direct inquiries | [algorithms@siclink.com](mailto:algorithms@siclink.com) |
 
